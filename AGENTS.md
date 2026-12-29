@@ -1,5 +1,6 @@
 # kauffj.com
 
-- `public/` is the existing website. Keep its files identical to the last Pages release at `b6b5e27` while the redesign is under review. The old homepage references the photo on the frozen public `master` branch.
-- Keep the site plain HTML, CSS and local assets. The shared static worker runs `npm ci && npm run build` to copy the public files to `dist/`. There are no package dependencies.
-- Pushing `main` deploys to the shared server. Read `~/projects/server-config/SERVER.md` before changing hosting. Check changes on the deployed URLs and compare the public files with the original release.
+- Edit `next/` for design iterations and check [next.kauffj.com](https://next.kauffj.com/) on desktop and mobile. It is public and carries a noindex header. Keep assets local and the page usable without JavaScript.
+- `public/` serves [kauffj.com](https://kauffj.com/). Keep it identical to Pages commit `b6b5e27` until Jeremy approves a switch. Its HTML still uses the original public GitHub photo URL. Keep the public `master` branch frozen and the existing raw URL working.
+- The static worker runs `npm ci && npm run build` with zero package dependencies. It copies `public/` into `dist/` and seals `next/` alongside it. Keep non-public files out of both directories.
+- Pushing `main` deploys both hosts on the shared server. Read `~/projects/server-config/SERVER.md` before hosting changes. After a push check the preview over HTTPS and verify that the apex still matches the original files.
