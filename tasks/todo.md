@@ -1,3 +1,10 @@
+# Plain homepage preview
+
+- [x] Compare the original homepage and the first preview.
+- [x] Restore the original wording and visible links with a small, responsive stylesheet.
+- [x] Compare photo placement, check mobile sizing and verify all original destinations.
+- [ ] Deploy to next.kauffj.com and verify the live preview and unchanged apex.
+
 # Move kauffj.com off Pages
 
 - [x] Compare the remote homepage, public contact, old routes, and DNS with the local checkout.
