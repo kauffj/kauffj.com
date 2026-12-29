@@ -7,8 +7,6 @@
 - [x] Move only the web records and verify live files and redirects.
 - [x] Retire Pages and migrate the GitHub remote.
 - [x] Put the new design on next.kauffj.com and review it there on desktop and mobile.
-- [ ] Recheck the production files, deployment health, configuration snapshot and recovery notes.
+- [x] Recheck the production files, deployment health, configuration snapshot and recovery notes.
 
-The first build produced nine files. Each matched both the original Git blob and the corresponding HTTPS response from Pages. The original master branch remains the photo source.
-
-The shared server deployed both directories from one commit. The preview’s local image, system fonts and native press disclosure need no scripts or third-party requests. Desktop and phone review caught a wrap in the contact row.
+Review — The shared server pulled the renamed repository and served both sites from separate directories. All nine original files matched Pages over HTTPS. The old photo URL still works through the frozen `master` branch. The preview loaded only local files and passed layout checks at 18 widths after a fix to the contact row. Both slide decks, redirects, certificate renewal, DNS and deployment checks passed.
