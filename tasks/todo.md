@@ -4,7 +4,9 @@
 - [x] Verify public video destinations, speakers, credits and dates. Remove duplicates and audio-only entries.
 - [x] Give the homepage a short introduction to the archive and a clear way to get in touch.
 - [x] Build an archive that can be browsed and linked without a script or an embedded player.
-- [ ] Test links, navigation, file size and the live desktop and phone layouts. Check the original site against Pages.
+- [x] Test links, navigation, file size and the live desktop and phone layouts. Check the original site against Pages.
+
+Review — The homepage links to four recordings, four essays and two full lists. The archive covers 54 appearances from 2016 through 2026 and 88 original campaign videos. The three static pages and assets total under 100 KB. Checked publisher metadata, internal links, keyboard navigation and 24 viewport widths. The nine files on kauffj.com still match Pages. Some original press links restrict automated access.
 
 # Plain homepage preview
 
