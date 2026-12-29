@@ -1,3 +1,10 @@
+# Homepage selections
+
+- [x] Check the recordings, bylines and original reporting for the strongest direct associations.
+- [x] Make the homepage sound like Jeremy and keep the full archive easy to find.
+- [x] Compare layouts, verify destinations and archive counts, then test the static build.
+- [ ] Check the deployed preview on desktop and mobile and compare the main site to its original files.
+
 # Video archive and homepage
 
 - [x] Check the existing site, Kauffmanizer and sources for past appearances.
