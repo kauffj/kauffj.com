@@ -1,0 +1,1 @@
+- 2026-12-29 — Keep the hosting move and redesign separate. Check the unchanged apex against the old live bytes and review design iterations on the deployed subdomain.
