@@ -2,6 +2,6 @@
   "name": "kauffj.com",
   "private": true,
   "scripts": {
-    "build": "test -s next/index.html && rm -rf dist && cp -R public dist"
+    "build": "test -s next/index.html && test -s next/videos/index.html && test -s next/videos/senate/index.html && rm -rf dist && cp -R public dist"
   }
 }

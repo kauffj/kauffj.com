@@ -1,3 +1,11 @@
+# Video archive and homepage
+
+- [x] Check the existing site, Kauffmanizer and sources for past appearances.
+- [x] Verify public video destinations, speakers, credits and dates. Remove duplicates and audio-only entries.
+- [x] Give the homepage a short introduction to the archive and a clear way to get in touch.
+- [x] Build an archive that can be browsed and linked without a script or an embedded player.
+- [ ] Test links, navigation, file size and the live desktop and phone layouts. Check the original site against Pages.
+
 # Plain homepage preview
 
 - [x] Compare the original homepage and the first preview.
