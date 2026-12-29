@@ -3,7 +3,9 @@
 - [x] Compare the original homepage and the first preview.
 - [x] Restore the original wording and visible links with a small, responsive stylesheet.
 - [x] Compare photo placement, check mobile sizing and verify all original destinations.
-- [ ] Deploy to next.kauffj.com and verify the live preview and unchanged apex.
+- [x] Deploy to next.kauffj.com and verify the live preview and unchanged apex.
+
+Review — The page keeps the original lists, blue links and family photo. The photo sits beside the list on wider screens so the contact links fit on a laptop. All 20 links were reachable by keyboard. Live checks at 20 widths found no overlap or horizontal scrolling. The four preview files total 63,688 bytes. All nine apex files still match the original Pages responses.
 
 # Move kauffj.com off Pages
 
