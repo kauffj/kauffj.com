@@ -3,7 +3,9 @@
 - [x] Check the recordings, bylines and original reporting for the strongest direct associations.
 - [x] Make the homepage sound like Jeremy and keep the full archive easy to find.
 - [x] Compare layouts, verify destinations and archive counts, then test the static build.
-- [ ] Check the deployed preview on desktop and mobile and compare the main site to its original files.
+- [x] Check the deployed preview on desktop and mobile and compare the main site to its original files.
+
+Review — The homepage pairs the Senate promise with NBC’s footage and a short interview list with the original doorstep recording. Two Timcast episodes bring the archive to 56 appearances alongside 88 campaign videos. Verified the six featured recordings and three start times, all 29 homepage links by keyboard and all three live pages at 28 widths. The preview totals 97,273 bytes. All nine files on kauffj.com still match Pages.
 
 # Video archive and homepage
 
