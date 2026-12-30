@@ -3,7 +3,9 @@
 - [x] Compare Jeremy’s own homepage, short posts and public work today with what the preview says.
 - [x] Try two ways to lead with Jeremy’s words while keeping the archive, contact links and plain layout.
 - [x] Check the chosen links, responsive layout, asset size, accessibility and production build.
-- [ ] Publish on the preview, test the live pages and check that the original site is unchanged.
+- [x] Publish on the preview, test the live pages and check that the original site is unchanged.
+
+Review — The preview uses Jeremy’s original list, photo caption and lines from his public posts. Six more recordings bring the archive to 62 appearances and 88 campaign videos. Checked the 35 homepage links by keyboard and all three live pages at 35 widths. The preview totals 99,280 bytes. All nine files in the main release still match the original Pages checksums.
 
 # Homepage selections
 
