@@ -1,3 +1,10 @@
+# Personal homepage
+
+- [x] Compare Jeremy’s own homepage, short posts and public work today with what the preview says.
+- [x] Try two ways to lead with Jeremy’s words while keeping the archive, contact links and plain layout.
+- [x] Check the chosen links, responsive layout, asset size, accessibility and production build.
+- [ ] Publish on the preview, test the live pages and check that the original site is unchanged.
+
 # Homepage selections
 
 - [x] Check the recordings, bylines and original reporting for the strongest direct associations.

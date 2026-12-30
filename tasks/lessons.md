@@ -1,3 +1,5 @@
+- 2026-12-29 — Let Jeremy write the new lines. Use published wording verbatim, including the odd phrasing, and give him one place to change it.
+- 2026-12-29 — Start from Jeremy’s own words and what he’s doing now. A list of people he’s met and jokes about his past can still read like someone else’s bio.
 - 2026-12-29 — Choose homepage media for the guest, the actual exchange and the laugh. A full archive can include a minor appearance. The front page should give a stranger a good reason to play it.
 - 2026-12-29 — Keep the personal tone and make room for a public body of work. Give visitors useful ways into the video archive and connect them to the person behind it.
 - 2026-12-29 — Start homepage iterations from Jeremy’s original plain HTML, voice and lists. Keep the familiar blue links and unframed family photo. Skip decorative branding and portfolio layouts.
