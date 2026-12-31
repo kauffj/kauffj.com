@@ -1,3 +1,4 @@
+- 2026-12-31 — Read the list for repeated jokes, even when the source posts are different. Put related links together and use the line once.
 - 2026-12-29 — Let Jeremy write the new lines. Use published wording verbatim, including the odd phrasing, and give him one place to change it.
 - 2026-12-29 — Start from Jeremy’s own words and what he’s doing now. A list of people he’s met and jokes about his past can still read like someone else’s bio.
 - 2026-12-29 — Choose homepage media for the guest, the actual exchange and the laugh. A full archive can include a minor appearance. The front page should give a stranger a good reason to play it.

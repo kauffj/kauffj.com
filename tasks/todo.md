@@ -1,3 +1,10 @@
+# NH Maps
+
+- [x] Keep the original maps line and both links in one list item.
+- [x] Check the static build, link destinations and unchanged original files.
+
+Review — One entry links to NH Maps and the book. Both links returned 200. The build kept all 35 homepage links and matched all nine original Pages files.
+
 # Personal homepage
 
 - [x] Compare Jeremy’s own homepage, short posts and public work today with what the preview says.
